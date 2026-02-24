@@ -1,0 +1,26 @@
+{
+  "name": "kirotell",
+  "version": "1.0.0",
+  "description": "Node.js SIP User Agent that bridges audio between Yeastar PBX and OpenAI Realtime API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node init && node index.js",
+    "dev": "node init && node --watch index.js"
+  },
+  "keywords": [
+    "sip",
+    "pbx",
+    "openai",
+    "realtime",
+    "audio",
+    "bridge"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "drachtio-srf": "^4.5.0",
+    "werift": "^0.19.0",
+    "ws": "^8.16.0",
+    "dotenv": "^16.3.1"
+  }
+}
